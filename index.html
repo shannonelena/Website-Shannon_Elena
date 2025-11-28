@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shannon Elena - Technical Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <nav class="sidebar" id="mySidebar">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">×</a>
+        <div class="profile-area">
+            <img src="assets/profile-photo.jpg" alt="Profile Picture" class="profile-img">
+            <h3>SHANNON ELENA</h3>
+            <p>Medical Technology Student</p>
+        </div>
+        <a href="#about"><i class="fa fa-user"></i> ABOUT ME</a>
+        <a href="#projects"><i class="fa fa-th-large"></i> PROJECTS</a>
+        <a href="#skills"><i class="fa fa-wrench"></i> SKILLS</a>
+        <a href="#contact"><i class="fa fa-envelope"></i> CONTACT</a>
+        <a href="https://github.com/ShannonElenaTech" target="_blank"><i class="fab fa-github"></i> GITHUB</a>
+    </nav>
+
+    <div class="main-content" id="main">
+        <button class="openbtn" onclick="openNav()">☰ Menu</button>
+
+        <section id="about" class="section-container">
+            <h1 class="section-title">ABOUT ME</h1>
+            <hr>
+            <p>Hello! I am <strong>Shannon Elena</strong>, a Medical Technology student at ITS with a strong focus on <strong>Biomedical Instrumentation</strong> and <strong>Programming</strong>. My passion lies in applying technology—from IoT firmware development to signal processing—to solve complex problems in the medical and environmental sectors. I am proficient in C++, Python, and circuit design tools like KiCad.</p>
+            <div class="info-grid">
+                <div><strong><i class="fa fa-graduation-cap"></i> Education:</strong> Medical Technology, Sepuluh Nopember Institute of Technology (ITS)</div>
+                <div><strong><i class="fa fa-lightbulb"></i> Focus:</strong> Biomedical Instrumentation, IoT, Signal Processing</div>
+            </div>
+        </section>
+
+        <section id="projects" class="section-container">
+            <h1 class="section-title">FEATURED PROJECTS</h1>
+            <hr>
+
+            <div class="project-item">
+                <div class="project-image-container">
+                    <img src="assets/project-1.jpg" alt="IoT Flood Monitoring System" class="project-img">
+                </div>
+                <div class="project-details">
+                    <h3>IoT-Based Flood Monitoring and Early Warning System Using ESP32 and Telegram Notification</h3>
+                    <p class="tech-stack"><strong>Tech Stack:</strong> ESP32 (C++ Firmware), Ultrasonic Sensor, Telegram API, IoT Communication</p>
+                    <p>Developed an automatic, real-time flood monitoring system. The core system utilizes an <strong>ESP32</strong> microcontroller programmed in <strong>C++</strong> to read water level sensor data. If a critical threshold is met, the system triggers an immediate warning notification via the <strong>Telegram API</strong>, demonstrating competence in <strong>IoT firmware development</strong> and <strong>cloud integration</strong> for disaster mitigation.</p>
+                    
+                    <a href="https://github.com/ShannonElenaTech/IoT-Flood-Monitoring" target="_blank" class="btn-github"><i class="fab fa-github"></i> View Code on GitHub</a>
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-image-container">
+                    <img src="assets/project-2.jpg" alt="Patient Safety Monitoring Sensor" class="project-img">
+                </div>
+                <div class="project-details">
+                    <h3>Patient Safety Monitoring Sensor</h3>
+                    <p class="tech-stack"><strong>Tech Stack:</strong> Biomedical Sensing, Circuit Design (KiCad/Proteus), Signal Processing (Python/MATLAB), Microcontroller</p>
+                    <p>Designed and prototyped a specialized safety monitoring sensor system, relevant to clinical/occupational health settings (e.g., for miners). This project required detailed <strong>circuit design</strong> using <strong>KiCad</strong> and <strong>Proteus</strong>, followed by <strong>signal acquisition and processing</strong> techniques (similar to my experience with <strong>EEG data using Python</strong>) to accurately assess and report patient/worker condition, highlighting skills in <strong>bio-instrumentation</strong> and <strong>data analysis</strong>.</p>
+                    <a href="https://github.com/ShannonElenaTech/Patient-Safety-Sensor" target="_blank" class="btn-github"><i class="fab fa-github"></i> View Project Details</a>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="skills" class="section-container">
+            <h1 class="section-title">TECHNICAL SKILLS</h1>
+            <hr>
+            <div class="skills-grid">
+                <div>
+                    <h4>Programming & Data</h4>
+                    <p>C++, Python (Pandas, Numpy, EEG Processing), MATLAB, IBM SPSS Statistics 26</p>
+                </div>
+                <div>
+                    <h4>Embedded Systems & IoT</h4>
+                    <p>ESP32 Firmware Development, Sensor Integration, Arduino IDE, IoT Communication Protocols</p>
+                </div>
+                <div>
+                    <h4>Electronics & Design</h4>
+                    <p>Circuit Design (KiCad, Proteus 8), PCB Layout, Analog & Digital Electronics</p>
+                </div>
+                <div>
+                    <h4>Medical & Application</h4>
+                    <p>Bio-instrumentation, Signal Processing, Basic SIM-RS Web Development</p>
+                </div>
+            </div>
+            <h4>C++ (Firmware)</h4>
+            <div class="progress-bar-bg"><div class="progress-bar" style="width:85%">85%</div></div>
+        </section>
+
+        <section id="contact" class="section-container">
+            <h1 class="section-title">CONTACT ME</h1>
+            <hr>
+            <p><i class="fa fa-envelope fa-fw"></i> Email: <strong>elenashannon88@gmail.com</strong></p>
+            <p><i class="fab fa-linkedin fa-fw"></i> LinkedIn: <strong><a href="https://www.linkedin.com/in/shannon-elena-b429b4326" target="_blank">linkedin.com/in/shannon-elena-b429b4326</a></strong></p>
+            <p><i class="fa fa-map-marker fa-fw"></i> Location: Surabaya, Indonesia</p>
+        </section>
+
+        <footer class="footer">
+            <p>&copy; 2025 Shannon Elena. Powered by HTML, CSS, and JS.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
